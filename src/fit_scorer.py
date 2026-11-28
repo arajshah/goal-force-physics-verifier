@@ -1,4 +1,10 @@
-"""Fit the physics plausibility scorer and report rank correlations."""
+"""Fit the physics plausibility scorer and report rank correlations.
+
+Searches nonnegative weight combinations over the five plausibility
+metrics, scores the candidates against human rankings, and reports
+leave-one-scenario-out pairwise accuracy plus Spearman and Kendall
+correlations.
+"""
 
 from __future__ import annotations
 

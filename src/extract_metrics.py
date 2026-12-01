@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 
-"""Extract physics metrics from simulation results for scoring."""
+"""Extract physics metrics from simulation results for scoring.
+
+Target directions come from each Goal Force example CSV's target_indirect_force_angle.
+"""
 
 from __future__ import annotations
 

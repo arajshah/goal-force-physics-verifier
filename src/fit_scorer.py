@@ -4,6 +4,7 @@ Searches nonnegative weight combinations over the five plausibility
 metrics, scores the candidates against human rankings, and reports
 leave-one-scenario-out pairwise accuracy plus Spearman and Kendall
 correlations.
+The fitted weights are saved alongside the metrics so a run can be reproduced later.
 """
 
 from __future__ import annotations

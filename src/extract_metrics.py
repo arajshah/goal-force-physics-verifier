@@ -3,6 +3,7 @@
 """Extract physics metrics from simulation results for scoring.
 
 Target directions come from each Goal Force example CSV's target_indirect_force_angle.
+Angles are recorded in degrees to match the values shown in the result tables.
 """
 
 from __future__ import annotations

@@ -3,6 +3,7 @@
 Reads segmentation masks and tracked points from the extracted features and
 writes annotated videos to results/ for visual inspection. Each annotated
 video keeps the original frames with the masks and tracks drawn on top.
+Overlays are drawn on the original frames so feature locations stay easy to check.
 """
 
 from pathlib import Path

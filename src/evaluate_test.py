@@ -6,6 +6,7 @@ results/final_test_evaluation.csv. Nothing is refit on the final-test
 scenarios; the development-all weights are used as-is.
 The test scenarios are soccer and paw_tool3, which never appear in training.
 Scores are compared within each scenario so scene scale does not dominate the ranking.
+The frozen weights keep the final test separate from model selection.
 """
 
 import json

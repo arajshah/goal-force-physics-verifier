@@ -5,6 +5,7 @@ metrics, scores the candidates against human rankings, and reports
 leave-one-scenario-out pairwise accuracy plus Spearman and Kendall
 correlations.
 The fitted weights are saved alongside the metrics so a run can be reproduced later.
+Rank correlations summarize agreement with the human ordering.
 """
 
 from __future__ import annotations

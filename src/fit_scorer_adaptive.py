@@ -46,6 +46,7 @@ EXPECTED_SEEDS = {5, 6, 7, 8}
 
 
 def validate_data(metrics_df: pd.DataFrame, rankings_df: pd.DataFrame) -> None:
+    """Validate the frozen training scenarios, seeds, and rankings."""
     required_metrics = {"scenario", "seed", "interaction_mode", *METRICS}
     missing = required_metrics - set(metrics_df.columns)
     if missing:

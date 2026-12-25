@@ -1,3 +1,4 @@
+# Fits scorer weights from extracted scenario metrics.
 """Fit the physics plausibility scorer and report rank correlations.
 
 Searches nonnegative weight combinations over the five plausibility

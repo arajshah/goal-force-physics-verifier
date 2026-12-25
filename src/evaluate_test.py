@@ -1,3 +1,4 @@
+# Evaluation entry point for scoring held-out scenarios.
 """Evaluate the frozen physics verifier on the untouched final-test scenarios.
 
 Scores the soccer and paw_tool3 candidates with the development-all weights

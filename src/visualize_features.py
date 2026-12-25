@@ -1,3 +1,4 @@
+# Plots extracted features for visual inspection.
 """Render mask and track overlays for a few seed-5 videos.
 
 Reads segmentation masks and tracked points from the extracted features and

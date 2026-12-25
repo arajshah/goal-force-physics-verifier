@@ -1,3 +1,4 @@
+# Adaptive variant of the scorer fitting routine.
 """Fit adaptive per-interaction-mode weights for the physics verifier.
 
 Grid-searches weights over the five physics metrics (goal completion, direction

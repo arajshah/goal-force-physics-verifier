@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Extracts per-scenario metrics used by the scorer.
 
 """Extract physics metrics from simulation results for scoring.
 

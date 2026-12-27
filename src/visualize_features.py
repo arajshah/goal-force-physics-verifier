@@ -7,6 +7,7 @@ video keeps the original frames with the masks and tracks drawn on top.
 Overlays are drawn on the original frames so feature locations stay easy to check.
 Seed-5 videos are used so the overlays stay comparable across runs.
 Each overlay is written to results/ with an _overlay suffix.
+Masks and tracked points are read from the extracted features.
 """
 
 from pathlib import Path

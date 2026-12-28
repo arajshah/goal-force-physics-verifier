@@ -8,6 +8,7 @@ Overlays are drawn on the original frames so feature locations stay easy to chec
 Seed-5 videos are used so the overlays stay comparable across runs.
 Each overlay is written to results/ with an _overlay suffix.
 Masks and tracked points are read from the extracted features.
+Only visible tracked points within the frame are drawn.
 """
 
 from pathlib import Path

@@ -6,6 +6,7 @@
 Target directions come from each Goal Force example CSV's target_indirect_force_angle.
 Angles are recorded in degrees to match the values shown in the result tables.
 Metrics are written per candidate for the scoring stage.
+Output rows are sorted by scenario and seed.
 """
 
 from __future__ import annotations

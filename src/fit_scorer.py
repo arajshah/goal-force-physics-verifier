@@ -8,6 +8,7 @@ correlations.
 The fitted weights are saved alongside the metrics so a run can be reproduced later.
 Rank correlations summarize agreement with the human ordering.
 Leave-one-scenario-out accuracy checks generalization across scenarios.
+Pairwise accuracy awards half credit to tied scores.
 """
 
 from __future__ import annotations

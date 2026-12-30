@@ -8,6 +8,7 @@ on the frozen 10 training scenarios (seeds 5-8), and saves the best weights per
 interaction mode along with the evaluation summary.
 Weights are searched per interaction mode rather than shared across all scenarios.
 The adaptive variant refits after each round instead of using one fixed weighting.
+When no other scenario shares the held-out interaction mode, fitting uses all remaining scenarios.
 """
 
 from __future__ import annotations

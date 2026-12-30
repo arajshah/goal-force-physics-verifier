@@ -143,6 +143,7 @@ For each of the 10 development scenarios:
 4. repeat for all scenarios.
 
 This tests generalization across scenarios rather than merely across random seeds.
+Each LOSO fold evaluates four candidate videos.
 
 ![LOSO results](figures/loso_results.png)
 

@@ -9,6 +9,7 @@ The test scenarios are soccer and paw_tool3, which never appear in training.
 Scores are compared within each scenario so scene scale does not dominate the ranking.
 The frozen weights keep the final test separate from model selection.
 Candidate scores use the development-all weights without refitting.
+Ties in verifier score count as half correct when computing pairwise accuracy.
 """
 
 import json

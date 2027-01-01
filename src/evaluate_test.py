@@ -10,6 +10,7 @@ Scores are compared within each scenario so scene scale does not dominate the ra
 The frozen weights keep the final test separate from model selection.
 Candidate scores use the development-all weights without refitting.
 Ties in verifier score count as half correct when computing pairwise accuracy.
+The evaluation also measures Spearman and Kendall rank correlations against human rankings.
 """
 
 import json
